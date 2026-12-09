@@ -1,0 +1,6 @@
+{
+  "name": "ClinIQ — AI Clinical History & Patient Intake",
+  "description": "ClinIQ patient-facing AI clinical history-taking, medical document digitization, and physician intake platform for Indian hospitals and AYUSH institutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
